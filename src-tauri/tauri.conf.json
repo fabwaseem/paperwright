@@ -1,0 +1,80 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Paperwright",
+  "version": "0.1.0",
+  "identifier": "com.paperwright.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm pdfium && pnpm dev",
+    "devUrl": "http://localhost:1433",
+    "beforeBuildCommand": "pnpm pdfium && pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Paperwright",
+        "width": 1320,
+        "height": 860,
+        "minWidth": 760,
+        "minHeight": 480,
+        "decorations": false,
+        "visible": false,
+        "backgroundColor": "#d5dad8",
+        "dragDropEnabled": true
+      }
+    ],
+    "security": {
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self'",
+        "style-src": "'self' 'unsafe-inline'",
+        "img-src": "'self' data: blob: page: http://page.localhost",
+        "font-src": "'self'",
+        "connect-src": "ipc: http://ipc.localhost",
+        "object-src": "'none'",
+        "base-uri": "'none'",
+        "form-action": "'none'",
+        "frame-ancestors": "'none'"
+      },
+      "capabilities": [
+        "main"
+      ]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "../LICENSE": "licences/LICENSE.txt",
+      "../THIRD-PARTY.md": "licences/THIRD-PARTY.md",
+      "resources/sample.pdf": "sample.pdf",
+      "resources/pdfium/LICENSE.txt": "licences/pdfium.txt"
+    },
+    "category": "Productivity",
+    "publisher": "Waseem Anjum",
+    "homepage": "https://github.com/fabwaseem/paperwright",
+    "copyright": "Copyright (C) 2026 Waseem Anjum",
+    "license": "AGPL-3.0-only",
+    "shortDescription": "Compare, check and redact PDFs offline",
+    "longDescription": "See what changed in a contract, what a PDF still gives away, and take names out with proof. Also reads, fills, signs and edits PDF files on your own computer.",
+    "fileAssociations": [
+      {
+        "ext": [
+          "pdf"
+        ],
+        "name": "PDF document",
+        "description": "PDF document",
+        "role": "Editor",
+        "mimeType": "application/pdf"
+      }
+    ],
+    "targets": "all"
+  }
+}

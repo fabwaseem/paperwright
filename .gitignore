@@ -1,0 +1,30 @@
+node_modules/
+target/
+dist/
+/release/
+src-tauri/gen/schemas/
+# Fetched by `pnpm pdfium`, with a checked hash.
+src-tauri/resources/pdfium/
+
+.fixtures/
+.internal/
+.dev-keys/
+.keys/
+test-results/
+playwright-report/
+*.log
+*.key
+*.pem
+*.pfx
+.env*
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+.DS_Store
+Thumbs.db
+.claude/
+.impeccable/
+
+# One job at a time is a choice of the author's PC.
+.cargo/

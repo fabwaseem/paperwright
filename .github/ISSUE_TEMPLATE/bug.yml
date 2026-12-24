@@ -1,0 +1,50 @@
+name: Something does not work
+description: Report a fault in Paperwright.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please never attach a private document. The sample lease or a PDF you made up is best.
+        If redacted text can be found again, do not write it here. Report it privately as a security problem.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open the sample lease
+        2. …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Paperwright version
+      description: At the bottom of Settings.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows, Linux, macOS on Apple silicon, macOS on Intel]
+    validations:
+      required: true
+  - type: input
+    id: system-version
+    attributes:
+      label: System version
+      placeholder: Windows 11 25H2, Fedora 43 with GNOME, macOS 26
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Which program made the PDF, pictures, messages.

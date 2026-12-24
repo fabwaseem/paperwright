@@ -1,0 +1,28 @@
+name: Suggest a change
+description: Something Paperwright should do, or do differently.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The situation matters more than the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you manage today?
+  - type: checkboxes
+    id: read
+    attributes:
+      label: Before you send it
+      options:
+        - label: I looked at the [roadmap](https://github.com/fabwaseem/paperwright/blob/main/ROADMAP.md) and the open issues.
+          required: true

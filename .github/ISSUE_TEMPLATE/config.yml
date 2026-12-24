@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/fabwaseem/paperwright/security/advisories/new
+    about: Please report it privately, not as an issue. This includes any way to find redacted text again.
+  - name: Read the questions and answers
+    url: https://github.com/fabwaseem/paperwright/blob/main/docs/FAQ.md
+    about: Answers to common questions.
