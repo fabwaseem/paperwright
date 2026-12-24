@@ -50,7 +50,7 @@ This is version 0.1.0, the first release. Nobody outside the project has tried i
 |---|---|---|
 | Windows | `Paperwright_0.1.0_x64-setup.exe` | Windows 10 or 11, 64-bit |
 | Linux | `Paperwright_0.1.0_amd64.AppImage`, `.deb` or `.rpm` | 64-bit Intel or AMD, a recent system with WebKitGTK 4.1 |
-| macOS | `Paperwright_0.1.0_aarch64.dmg` (Apple silicon) or `Paperwright_0.1.0_x64.dmg` (Intel) | macOS 13.3 or newer |
+| macOS | Not in 0.1.0 | No Mac build machine was free |
 
 The Linux and macOS files appear only if they were built and started without a fault.
 
