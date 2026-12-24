@@ -150,13 +150,9 @@ fn redaction_end_to_end() {
                 );
             }
         }
-        std::fs::copy(
-            &out,
-            Path::new(env!("CARGO_MANIFEST_DIR"))
-                .join("../.fixtures/out")
-                .join(format!("engine-{name}")),
-        )
-        .unwrap();
+        let kept = Path::new(env!("CARGO_MANIFEST_DIR")).join("../.fixtures/out");
+        std::fs::create_dir_all(&kept).unwrap();
+        std::fs::copy(&out, kept.join(format!("engine-{name}"))).unwrap();
     }
 }
 

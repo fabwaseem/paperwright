@@ -280,7 +280,11 @@ fn limits(p: &Pdfium, bytes: &[u8], password: Option<&str>) -> u32 {
         }
         let bits = b.FPDF_GetDocPermissions(d);
         b.FPDF_CloseDocument(d);
-        bits
+        // C's `unsigned long` has 32 bits on Windows and 64 elsewhere.
+        #[allow(clippy::unnecessary_cast)]
+        {
+            bits as u32
+        }
     }
 }
 
